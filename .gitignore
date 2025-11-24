@@ -1,0 +1,8 @@
+.env
+node_modules/
+cache.json
+plans.json
+queue.json
+.DS_Store
+Thumbs.db
+
